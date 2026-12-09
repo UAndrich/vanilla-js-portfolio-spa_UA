@@ -1,0 +1,148 @@
+<br>
+<div class="js_title" data-i18n="javascript">Die Ampelsteuerung des RPi 5 Projekts als JavaScript-Anwendung implementiert.</div>
+<div class="js">
+    
+    <section id="Ampelsimulation">
+        <b data-i18n="ampel_sim">Ampelsimulation (8-Phasen-Steuerung)</b>
+        <div>
+            <div class="ampel_1">
+
+                <div class="red1">
+                    <div id="red1"></div>
+                </div>
+                <div class="yellow1">
+                    <div id="yellow1"></div>
+                </div>
+                <div class="green1">
+                    <div id="green1"></div>
+                </div>
+
+            </div>
+            <div class="ampel_2">
+
+                <div class="red2">
+                    <div id="red2"></div>
+                </div>
+                <div class="yellow2">
+                    <div id="yellow2"></div>
+                </div>
+                <div class="green2">
+                    <div id="green2"></div>
+                </div>
+
+            </div>
+        </div>
+        <button id="ampel-control-btn" class="home" onclick="startAmpel()" data-i18n="ampel_start">Ampel Starten</button>
+    </section>
+    
+    <section id="Ampelphasen">
+        <table class="table-box">
+            <caption data-i18n="ampel_phase">Ampelphasen-Matrix</caption>
+            <thead class="table-header">
+                <tr>
+                <th scope="col"></th>
+                <th scope="col">Rot</th>
+                <th scope="col">Gelb</th>
+                <th scope="col">Grün</th>
+                <th scope="col">Rot</th>
+                <th scope="col">Gelb</th>
+                <th scope="col">Grün</th>
+                <th scope="col">Zeit</th>
+                </tr>
+                <tr style="font-size: 0.8rem;font-weight: lighter;">
+                <th scope="col"></th>
+                <th scope="col">A 1</th>
+                <th scope="col">A 1</th>
+                <th scope="col">A 1</th>
+                <th scope="col">A 2</th>
+                <th scope="col">A 2</th>
+                <th scope="col">A 2</th>
+                <th scope="col">Phase</th>
+                </tr>
+            </thead>
+            <tbody class="table-content">
+                <tr id="row-phase1">
+                <td>Phase 1</td>
+                <td id="r1">0</td>
+                <td id="y1">0</td>
+                <td id="g1">0</td>
+                <td id="r2">0</td>
+                <td id="y2">0</td>
+                <td id="g2">0</td>
+                <td id="t">0</td>
+                </tr>
+                <tr id="row-phase2">
+                <td>Phase 2</td>
+                <td id="r1">0</td>
+                <td id="y1">0</td>
+                <td id="g1">0</td>
+                <td id="r2">0</td>
+                <td id="y2">0</td>
+                <td id="g2">0</td>
+                <td id="t">0</td>
+                </tr>
+                <tr id="row-phase3">
+                <td>Phase 3</td>
+                <td id="r1">0</td>
+                <td id="y1">0</td>
+                <td id="g1">0</td>
+                <td id="r2">0</td>
+                <td id="y2">0</td>
+                <td id="g2">0</td>
+                <td id="t">0</td>
+                </tr>
+                <tr id="row-phase4">
+                <td>Phase 4</td>
+                <td id="r1">0</td>
+                <td id="y1">0</td>
+                <td id="g1">0</td>
+                <td id="r2">0</td>
+                <td id="y2">0</td>
+                <td id="g2">0</td>
+                <td id="t">0</td>
+                </tr>
+                <tr id="row-phase5">
+                <td>Phase 5</td>
+                <td id="r1">0</td>
+                <td id="y1">0</td>
+                <td id="g1">0</td>
+                <td id="r2">0</td>
+                <td id="y2">0</td>
+                <td id="g2">0</td>
+                <td id="t">0</td>
+                </tr>
+                <tr id="row-phase6">
+                <td>Phase 6</td>
+                <td id="r1">0</td>
+                <td id="y1">0</td>
+                <td id="g1">0</td>
+                <td id="r2">0</td>
+                <td id="y2">0</td>
+                <td id="g2">0</td>
+                <td id="t">0</td>
+                </tr>
+                <tr id="row-phase7">
+                <td>Phase 7</td>
+                <td id="r1">0</td>
+                <td id="y1">0</td>
+                <td id="g1">0</td>
+                <td id="r2">0</td>
+                <td id="y2">0</td>
+                <td id="g2">0</td>
+                <td id="t">0</td>
+                </tr>
+                <tr id="row-phase8">
+                <td>Phase 8</td>
+                <td id="r1">0</td>
+                <td id="y1">0</td>
+                <td id="g1">0</td>
+                <td id="r2">0</td>
+                <td id="y2">0</td>
+                <td id="g2">0</td>
+                <td id="t">0</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+</div>

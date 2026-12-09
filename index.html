@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Einschränkungn der Sichtbarkeit für search bots-->
+    <meta name="robots" content="noindex, nofollow">
+    <title>UA-Index</title>
+    <!--CSS-->
+    <link rel="stylesheet" href="style.css">
+    <style></style>
+    <!--JavaScript-->
+    <script type="module" src="script.js"></script>
+</head>
+
+<body>
+    <!--body-->  
+    <b data-i18n="body">Body</b>
+    <nav>
+        <b data-i18n="nav_bar">Navigationsleiste</b>
+        <div class="lang-bar">
+            <div class="language">
+                <!--Sprachwahl-Knöpfe >> onclick: script.js-Funktionsaufruf-->
+                <button id="DE" onclick="changeLanguage('de')"
+                data-i18n="de">
+                    DE
+                    <img src="assets/images/german.png"
+                    title="Deutsch"></button>
+                <button id="EN" onclick="changeLanguage('en')"
+                data-i18n="en">
+                    EN
+                    <img src="assets/images/english.png"
+                    title="English"></button>
+                <button id="SP" onclick="changeLanguage('sp')"
+                data-i18n="sp">
+                    SP
+                    <img src="assets/images/spanish.png"
+                    title="Español"></button>
+                <button id="FR" onclick="changeLanguage('fr')"
+                data-i18n="fr">
+                    FR
+                    <img src="assets/images/french.png"
+                    title="Français"></button>
+                <button id="AR" onclick="changeLanguage('ar')"
+                data-i18n="ar">
+                    عر
+                    <img src="assets/images/arabic.png"
+                    title="العربية"></button>
+            </div>
+        </div>
+        <div class="nav-bar">
+            <!--Home-Button-->
+            <a class="home" href="index.html">
+                <img src="assets/images/home.png" title="Start">
+            </a>
+            <!--Seiten-Links (Hamburger-PopUp-Menu: Toggle-Knopf)-->
+            <button class="page-menu" id="nav-menu" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>          
+            <!--Seiten-Links (horizontale Buttons >> onclick: script.js-Funktionsaufruf)-->
+            <div class="page-links" id="nav-links">
+                <button id="main" onclick="changeMain('html/main.html')">
+                    <span data-i18n="home" title="Startseite">Home</span></button>      
+                <span>|</span>
+                <button id="py" onclick="changeMain('html/py.html')">
+                    <span title="Python">RPi 5 (Python)</span></button>
+                <button id="js" onclick="changeMain('html/js.html')">
+                    <span title="JAVA-Script">JavaScript</span></button>
+                <span>|</span>
+                <button id="profil" onclick="changeMain('html/profil.html')">
+                    <span data-i18n="profil" title="Profil">Profil</span></button>
+                <button id="contact" onclick="changeMain('html/contact.html')">
+                    <span data-i18n="contact" title="Kontakt">Kontakt</span></button>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <b data-i18n="header">Uwe Andrich | Fachinformatiker für Anwendungsentwicklung (IHK – in Umschulung)</b>
+    </header>
+
+    <main>
+        <b data-i18n="main">Über mich & Projekte</b>
+        <!--main-Platzhalter: fetch() von .html files via script.js-Funktionsaufruf >> -->
+        <div id="main-placeholder">
+        </div>
+    </main>
+
+    <footer>
+        <b data-i18n="footer">© 2026 Uwe Andrich – Siegen-Weidenau</b>
+        <div class="footer">
+            <a href="#" id="scrollTop">↑</a>
+            <button id="contact2" onclick="changeMain('html/contact.html')">
+                <span data-i18n="contact" title="Kontakt">Kontakt</span></button>
+            <button id="impressum" onclick="changeMain('html/impressum.html')">
+                <span title="Impressum" data-i18n="impressum">Impressum</span></button>
+            <button id="dsgvo" onclick="changeMain('html/dsgvo.html')">
+                <span title="DSGVO">DSGVO</span></button>
+        </div>
+    </footer>
+
+</body>
+</html>
